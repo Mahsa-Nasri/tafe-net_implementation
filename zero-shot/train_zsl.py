@@ -27,7 +27,7 @@ def parse_args():
     parser.add_argument('--save-folder', default='zero-shot/checkpoints',
                         type=str, help='folder to save everything')
     parser.add_argument('--dataset', default='awa2',
-                        choices=['awa2', 'cub', 'sun', 'awa1', 'apy'],
+                        choices=['awa2', 'cub', 'sun', 'awa1', 'apy', 'flo'],
                         help='dataset')
     parser.add_argument('--data-root', default='data/zero-shot',
                         type=str, help='path to the data and split info')

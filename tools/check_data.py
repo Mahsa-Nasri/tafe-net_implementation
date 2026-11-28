@@ -7,7 +7,7 @@ compose: split sizes, train/test disjointness, metadata coverage, GloVe coverage
          loader will look up, and (with --feat) that the feature file covers every metadata key with
          the right dimension and finite values.
 zsl:     xlsa17 .mat keys and split sizes. The expected sizes are the "proposed split" numbers from
-         Xian et al. (TPAMI 2018, Table 2).
+         Xian et al. (TPAMI 2018, Table 2); flo is the CVPR 2018 release of Xian et al.
 """
 import argparse
 import sys
@@ -25,6 +25,9 @@ ZSL = {
     'cub': (11788, 7057, 1764, 2967, 312, 200),
     'sun': (14340, 10320, 2580, 1440, 102, 717),
     'apy': (15339, 5932, 1483, 7924, 64, 32),
+    # extension: Oxford Flowers-102 from Xian et al. (CVPR 2018, cvpr18xian.zip); 82 seen / 20 unseen
+    # classes; the 'att' matrix holds 1024-d sentence embeddings (Reed et al. 2016), not attributes
+    'flo': (8189, 5631, 1403, 1155, 1024, 102),
 }
 problems = []
 

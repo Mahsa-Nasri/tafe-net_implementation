@@ -27,5 +27,11 @@
   "sun-zsl-ce": {"--dataset": "sun", "-a": "tafenet_default", "--emb-dim": "102", "--hidden-dim": "2048", "--epochs": "60", "--low": "30", "--high": "45", "--loss": "ce"},
   "sun-gzsl-ce": {"--dataset": "sun", "-a": "tafenet_default", "--emb-dim": "102", "--hidden-dim": "2048", "--epochs": "60", "--low": "30", "--high": "45", "--gzsl": "", "--loss": "ce"},
   "apy-zsl-ce": {"--dataset": "apy", "-a": "tafenet_2layer", "--emb-dim": "64", "--hidden-dim": "2048", "--epochs": "60", "--low": "30", "--high": "45", "--loss": "ce"},
-  "apy-gzsl-ce": {"--dataset": "apy", "-a": "tafenet_2layer", "--emb-dim": "64", "--hidden-dim": "2048", "--epochs": "60", "--low": "30", "--high": "45", "--gzsl": "", "--loss": "ce"}
+  "apy-gzsl-ce": {"--dataset": "apy", "-a": "tafenet_2layer", "--emb-dim": "64", "--hidden-dim": "2048", "--epochs": "60", "--low": "30", "--high": "45", "--gzsl": "", "--loss": "ce"},
+
+  "_comment_flo": "Extension: Oxford Flowers-102 (FLO), 1024-d sentence embeddings as task descriptions, paper settings otherwise; upstream loss and Eq. 6 loss.",
+  "flo-zsl":     {"--dataset": "flo", "-a": "tafenet_default", "--emb-dim": "1024", "--hidden-dim": "2048", "--epochs": "60", "--low": "30", "--high": "45"},
+  "flo-gzsl":    {"--dataset": "flo", "-a": "tafenet_default", "--emb-dim": "1024", "--hidden-dim": "2048", "--epochs": "60", "--low": "30", "--high": "45", "--gzsl": ""},
+  "flo-zsl-ce":  {"--dataset": "flo", "-a": "tafenet_default", "--emb-dim": "1024", "--hidden-dim": "2048", "--epochs": "60", "--low": "30", "--high": "45", "--loss": "ce"},
+  "flo-gzsl-ce": {"--dataset": "flo", "-a": "tafenet_default", "--emb-dim": "1024", "--hidden-dim": "2048", "--epochs": "60", "--low": "30", "--high": "45", "--gzsl": "", "--loss": "ce"}
 }
