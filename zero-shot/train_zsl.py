@@ -62,6 +62,9 @@ def parse_args():
                         help='high thresholds')
     parser.add_argument('--beta', type=float, default=1,
                         help='coefficient for the embedding loss')
+    parser.add_argument('--loss', choices=['bce', 'ce'], default='bce',
+                        help='bce: upstream (BCEWithLogitsLoss on sigmoid outputs); '
+                             'ce: paper Eq. 6, softmax cross-entropy over the tasks (extension)')
     parser.add_argument('--seed', type=int, default=0,
                         help='random seed (replication addition)')
     args = parser.parse_args()
@@ -114,6 +117,7 @@ def run_training(args):
     device = 'cuda' if torch.cuda.is_available() else 'cpu'
     model = models.__dict__[args.arch](args.emb_dim, args.feat_dim,
                                        args.input_dim, args.hidden_dim)
+    model.return_logits = getattr(args, 'loss', 'bce') == 'ce'  # extension: Eq. 6 uses raw logits
     model = model.to(device)
     if device == 'cuda':
         model = torch.nn.DataParallel(model)
@@ -179,7 +183,10 @@ def run_training(args):
             testset, batch_size=args.batch_size, shuffle=False,
             num_workers=args.num_workers, pin_memory=True)
 
-    criterion = nn.BCEWithLogitsLoss().to(device)
+    if args.loss == 'ce':  # extension: paper Eq. 6
+        criterion = nn.CrossEntropyLoss().to(device)
+    else:  # upstream
+        criterion = nn.BCEWithLogitsLoss().to(device)
     optimizer = torch.optim.Adam(param_group, args.lr)
 
     for epoch in range(args.start_epoch, args.epochs):
@@ -289,7 +296,11 @@ def train(args, train_loader, model, criterion, optimizer, epoch):
 
             label_onehot = torch.zeros(size[0], nclass).to(device).scatter_(
                 1, rebatch_target.long().view(-1, 1), 1)
-            loss = criterion(out, label_onehot)
+            if args.loss == 'ce':
+                # Eq. 6: softmax over the T tasks in the minibatch, on raw logits
+                loss = criterion(out, rebatch_target.long())
+            else:
+                loss = criterion(out, label_onehot)
 
             # add embedding loss
             dist = decisions[-1]
@@ -370,6 +381,7 @@ def test(args):
     device = 'cuda' if torch.cuda.is_available() else 'cpu'
     model = models.__dict__[args.arch](args.emb_dim, args.feat_dim,
                                        args.input_dim, args.hidden_dim)
+    model.return_logits = getattr(args, 'loss', 'bce') == 'ce'  # extension: Eq. 6 uses raw logits
     model = model.to(device)
     if device == 'cuda':
         model = torch.nn.DataParallel(model).to(device)

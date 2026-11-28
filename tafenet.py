@@ -10,6 +10,8 @@ class TAFENet(nn.Module):
         self.config = config
         self.cin = feat_dim
         self.num_classes = 1  # use Sigmod logit
+        # extension: when True, forward() returns raw logits (for the Eq. 6 softmax loss)
+        self.return_logits = False
         in_dim = feature_in_dim
 
         # set up feature layers
@@ -62,7 +64,8 @@ class TAFENet(nn.Module):
         x = self.dropout(x)
         out = self.classifier(x)
 
-        out = torch.sigmoid(out)
+        if not self.return_logits:
+            out = torch.sigmoid(out)
         return out, weights
 
 
