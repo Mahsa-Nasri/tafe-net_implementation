@@ -66,7 +66,7 @@ Every dataset should end with `all checks passed`.
 Each run trains on `trainval` and evaluates on the test split after every epoch.
 
 ```bash
-python tools/run_zsl.py all --seeds 0 1 2        # all 12 configs x 3 seeds
+python tools/run_zsl.py all --seeds 0 1 2        # every config in configs_zsl.json (incl. -ce and FLO)
 python tools/run_zsl.py awa2-zsl --seeds 0       # or a single config
 python tools/summarize_zsl.py --out results/zsl.md
 ```
