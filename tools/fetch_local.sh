@@ -13,6 +13,7 @@ SOURCES=(
 "natural|https://senthilpurushwalkam.com/publications/compositional/compositional_split_natural.tar.gz|sha256:8fde559df6483c766531bf5addc6d61a5742ddc780d013e61673949ad2e0d7e1"
 "vrd_json|https://cs.stanford.edu/people/ranjaykrishna/vrd/json_dataset.zip|sha256:aef6b04c81a33b6dd9d702d67b5aacec297ec3359ccdb20d7ce1e29f841d3f55"
 "xlsa17|http://datasets.d2.mpi-inf.mpg.de/xian/xlsa17.zip|size:921803497"
+"flo|https://datasets.d2.mpi-inf.mpg.de/xian/cvpr18xian.zip|sha256:69da98209a5be75fa1ebddc6909180c81fdfc9859d02fe840bf7041667d29796"
 "glove|https://downloads.cs.stanford.edu/nlp/data/glove.6B.zip|none"
 "mitstates_hf|https://huggingface.co/datasets/AaronWu901225/MIT_states_UT_zappos/resolve/d3f1d1b05431a92aed318c5dd9f660866fcfa2a6/dataset.zip|sha256:ebd1b4bce5fcd9918f12d78ab7f1160dd3cccb61d9887301958d5bca96b03d4b"
 "nesy4vrd|https://zenodo.org/api/records/17076303/files/NeSy4VRD.zip/content|md5:4c83779814209077e25a7a707f441eed"

@@ -13,10 +13,12 @@ What this repository adds to the upstream code:
   accuracy (see [Deviations](#differences-between-the-paper-and-the-code)).
 - **Rebuilt compositional data** (MIT-States, StanfordVRD), because the upstream feature bundle is no
   longer publicly accessible.
-- **Extension**: *to be added* (see [Extension](#extension)).
+- **Extension**: training with the loss the paper describes (Eq. 6) instead of the released one, and a
+  sixth dataset with sentence descriptions, Oxford Flowers-102 (see [Extension](#4-extension-the-papers-loss-and-a-new-dataset-with-sentence-descriptions)).
 
 > Status: all five ZSL datasets run in both the ZSL and GZSL settings, 3 seeds each. None reaches the
-> paper's numbers (see [2.3](#23-results)). The compositional (Table 4) pipeline is written but not yet run.
+> paper's numbers (see [2.3](#23-results)). Extension run on FLO with both losses, 3 seeds each (see [4](#4-extension-the-papers-loss-and-a-new-dataset-with-sentence-descriptions)).
+> The compositional (Table 4) pipeline is written but not yet run.
 
 ---
 
@@ -120,7 +122,7 @@ What we observe:
 - **The classification loss sits at about 0.69 = ln 2 for the whole run.** That is the lowest value
   `BCEWithLogitsLoss` can reach when its input has already gone through a sigmoid (difference 3 below):
   the input is confined to (0, 1), so the loss can't fall below ln 2 for negative classes. We think this
-  double sigmoid is the main cause of the gap, but we have not tested it yet (see [Extension](#4-extension)).
+  double sigmoid is the main cause of the gap, but we have not tested it yet (see [Extension](#4-extension-the-papers-loss-and-a-new-dataset-with-sentence-descriptions)).
 - **Where the model does fit, it overfits.** On AWA2, unseen-class accuracy peaks early (epochs 4 to 27)
   and then falls, while training accuracy with hidden size 512 reaches 99%.
 - **GZSL is unstable on AWA1/AWA2 with hidden 2048.** Some epochs collapse to predicting only seen or only
@@ -156,9 +158,73 @@ The docstrings of [build_compose_data.py](tools/build_compose_data.py) and
 
 *Not yet run.*
 
-## 4. Extension
+## 4. Extension: the paper's loss, and a new dataset with sentence descriptions
 
-*To be added.*
+The replication pointed to one likely cause of the gap: the released code applies the sigmoid twice
+(difference 3), so the classification loss can't fall below ln 2 and the model barely learns. The
+extension tests two things:
+
+1. **The loss described in the paper.** `--loss ce` trains with Eq. 6, a softmax cross-entropy over
+   the tasks (classes) in each minibatch, computed on raw logits. `--loss bce` (the default) keeps the
+   upstream loss. Evaluation is unchanged, since it ranks classes by their scores.
+2. **A sixth dataset the paper did not use: Oxford Flowers-102 (FLO).** We use the release of Xian et
+   al. (CVPR 2018): ResNet-101 features, 82 seen / 20 unseen classes, 8,189 images. Each class is
+   described by a **1,024-d sentence embedding** (Reed et al. 2016, averaged over sentences written about
+   the images) instead of attributes, which tests whether TAFE-Net works with free-text task
+   descriptions.
+
+### 4.1 Data
+
+```bash
+bash tools/fetch_local.sh flo              # cvpr18xian.zip, 62.8 MB, checked by sha256
+mkdir -p data/_extract/cvpr18 data/zero-shot/flo
+unzip -q data/_incoming/flo/download 'cvpr18xian/data/FLO/*' -d data/_extract/cvpr18
+mv data/_extract/cvpr18/cvpr18xian/data/FLO/*.mat data/zero-shot/flo/
+python tools/check_data.py zsl data/zero-shot/flo
+```
+
+The loader reads FLO without changes (it uses `att` when `original_att` is missing).
+
+### 4.2 Run
+
+```bash
+python tools/run_zsl.py flo-zsl flo-gzsl flo-zsl-ce flo-gzsl-ce --seeds 0 1 2
+python tools/summarize_zsl.py --out results/zsl.md
+```
+
+All four configs use the paper's settings (hidden size 2048, 60 epochs, lr drops at 30 and 45, β = 0.1).
+One FLO run takes about 20 minutes. The `-ce` copies of the five paper datasets are also in
+[configs_zsl.json](configs_zsl.json) (`python tools/run_zsl.py awa2-zsl-ce ...`).
+
+### 4.3 Results on FLO
+
+Mean ± std over seeds 0, 1, 2, standard metric (per-class accuracy over the whole test set).
+
+| config | loss | ZSL top-1, best epoch | ZSL top-1, final epoch | GZSL u / s / H, best epoch | GZSL H, final epoch | training top-1 (seed 0) |
+|---|---|---|---|---|---|---|
+| `flo-*` | upstream (sigmoid + BCE) | 44.5 ± 9.2 | 41.3 ± 7.1 | 22.9 / 20.3 / 17.7 ± 11.4 | 15.3 ± 7.2 | 27% (ZSL) |
+| `flo-*-ce` | paper Eq. 6 | **53.1 ± 2.4** | **48.9 ± 2.3** | 13.7 / 89.9 / **23.7 ± 5.0** | **20.8 ± 4.8** | 100% (ZSL) |
+
+For reference, the same features and sentence embeddings in Xian et al. (CVPR 2018, Table 2), with no
+generated features: ZSL top-1 DEVISE 45.9, LATEM 40.4, ALE 48.5, ESZSL 51.0, SJE 53.4; GZSL H 11.5 to
+21.9 (best: ALE, u / s / H = 13.3 / 61.6 / 21.9). Their feature-generating model (f-CLSWGAN) reaches
+67.2 top-1 and H 65.6.
+
+What we observe:
+
+- **The paper's loss fixes training.** With the upstream loss, the classification loss stays at 0.69 (ln 2)
+  and training accuracy ends at 27 to 31%. With Eq. 6 the loss falls to 0.002 and training accuracy reaches 100%.
+- **It improves zero-shot accuracy by 8.6 points** (best epoch) and makes it much more stable across seeds
+  (std 2.4 instead of 9.2). Even without selecting the epoch on the test set, Eq. 6 gives 48.9.
+- **With Eq. 6, TAFE-Net on FLO is on par with the classic embedding methods** (SJE 53.4, ESZSL 51.0), and
+  its GZSL H (23.7) is slightly above the best of them (21.9). It stays far below methods that generate
+  features for unseen classes.
+- **In GZSL the model favours seen classes** (s = 89.9, u = 13.7): it is trained only on seen classes, and
+  nothing in Eq. 6 corrects for that. This is the usual GZSL bias; calibrating the scores of seen classes
+  is a natural next step.
+- On the paper's datasets, a 3-epoch AWA2 test (hidden 512, seed 0) already reached 56.7 top-1 with Eq. 6,
+  against a best of 45.3 over 60 epochs with the upstream loss. The full Eq. 6 sweep on the five paper
+  datasets has not been run yet.
 
 ## 5. Differences between the paper and the code
 
@@ -169,7 +235,7 @@ published code, or reported as a separate result.
 |---|---|---|---|
 | 1 | Average per-class top-1 accuracy (Xian et al.) | Per-class accuracy computed **inside each test batch of 32**, then averaged over batches (`utils.per_class_avg_accuracy`) | Report both: `upstream` and `full` (whole test set) |
 | 2 | Not stated | The reported number is the **best epoch on the test set** (no validation split) | Report both best-epoch and final-epoch |
-| 3 | Calibrated softmax cross-entropy (Eq. 6) | The model outputs `sigmoid(logit)`, which is then fed to `BCEWithLogitsLoss` (sigmoid applied twice) | Kept for the replication |
+| 3 | Calibrated softmax cross-entropy (Eq. 6) | The model outputs `sigmoid(logit)`, which is then fed to `BCEWithLogitsLoss` (sigmoid applied twice) | Kept for the replication; Eq. 6 is the extension (`--loss ce`) |
 | 4 | Task network hidden size 2048 | `configs.json` uses 512 for AWA2 | Run both (`awa2-*` and `awa2-*-upstream`) |
 | 5 | 2-layer task network for aPY | Only a 3-layer model is defined | Added `tafenet_2layer` in [models.py](models.py) |
 | 6 | MIT-States: 1,292 training pairs | Standard split has 1,262 | Use 1,262 |
@@ -184,7 +250,7 @@ which only changes epochs where both are 0); added `--seed`.
 
 ```
 configs.json            upstream configs (compositional + AWA2)
-configs_zsl.json        replication configs for all five ZSL datasets
+configs_zsl.json        replication configs for all five ZSL datasets, -ce (Eq. 6) copies, FLO
 models.py, tafenet.py   TAFE-Net model (meta learner + prediction network)
 zero-shot/              ZSL data loader and training script
 compositional-zs/       attribute-object composition loader and training script
