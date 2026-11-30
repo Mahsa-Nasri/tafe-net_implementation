@@ -139,6 +139,32 @@ Paper numbers for reference (Table 2):
 | ZSL T1 | 60.9 | 56.9 | 70.8 | 69.3 | 42.2 |
 | GZSL H | 33.0 | 49.2 | 63.2 | 52.2 | 36.8 |
 
+### 2.4 Checking the numbers without a GPU
+
+The logs of every finished run (48 runs: 36 replication, 12 extension) are committed in
+[results/logs/](results/logs/), one folder per run (`<dataset>/<arch>/<config>/run_<n>/`):
+
+- `arguments.json`: every setting the run used (config, seed, loss, hidden size, learning rates).
+- `log_train.txt`: test accuracy after every epoch, as `REPL epoch=...` lines with both metrics.
+- `train_progress.txt`: training loss, embedding loss and training top-1 at the end of every epoch.
+  Missing for one run (CUB GZSL, seed 1): its console log was overwritten when the resume command was
+  started twice by mistake, but its `log_train.txt` is complete.
+
+Rebuild the results table from these logs alone (needs only Python; no data, no GPU):
+
+```bash
+python tools/summarize_zsl.py --root results/logs
+```
+
+The output is identical to [results/zsl.md](results/zsl.md). To check a claim by hand, open the run's
+files: for example `results/logs/flo/tafenet_default/flo-zsl/run_*/train_progress.txt` shows the
+classification loss stuck at 0.694 and training top-1 ending at 27%, and the `flo-zsl-ce` runs show
+the loss falling to 0.002 and training top-1 reaching 100%.
+
+To re-run everything instead, follow 2.1 and 2.2. Runs are seeded; on this machine re-running a seed gave
+identical numbers, but another GPU or PyTorch version may differ slightly. After new runs,
+`python tools/export_logs.py` refreshes `results/logs/`.
+
 ## 3. Unseen attribute-object composition (paper Table 4)
 
 The upstream features for MIT-States and StanfordVRD are on a Google Drive link that is no longer
@@ -261,7 +287,8 @@ tools/
   extract_features.py   extract ImageNet CNN features for the compositional task
   run_zsl.py            run ZSL configs over several seeds
   summarize_zsl.py      collect logs into the results table
-results/                summarized results (committed)
+  export_logs.py        copy finished runs' logs into results/logs
+results/                summarized results and per-run logs (committed)
 ```
 
 ## Citation

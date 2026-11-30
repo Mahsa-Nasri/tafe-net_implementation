@@ -1,0 +1,12 @@
+# end-of-epoch training averages (classification + beta * embedding loss,
+# embedding loss, running top-1 on the seen training classes)
+epoch=0 emb_loss=0.25 loss=0.733 top1=4.63
+epoch=1 emb_loss=0.128 loss=0.706 top1=3.21
+epoch=2 emb_loss=0.0464 loss=0.697 top1=9.84
+epoch=3 emb_loss=0.0321 loss=0.696 top1=24.4
+epoch=4 emb_loss=0.0285 loss=0.693 top1=43.1
+epoch=5 emb_loss=0.02 loss=0.69 top1=61.8
+epoch=6 emb_loss=0.0194 loss=0.686 top1=83.4
+epoch=7 emb_loss=0.0188 loss=0.683 top1=88.4
+epoch=8 emb_loss=0.0181 loss=0.683 top1=89
+epoch=9 emb_loss=0.0169 loss=0.682 top1=89.8

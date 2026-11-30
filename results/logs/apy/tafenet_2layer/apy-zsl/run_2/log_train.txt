@@ -1,0 +1,314 @@
+[11-25-26 16:44  train_zsl.py:102 main] Results will be saved to zero-shot/checkpoints\apy\tafenet_2layer\apy-zsl\run_2
+[11-25-26 16:44  train_zsl.py:104 main] start training model tafenet_2layer
+[11-25-26 16:44  train_zsl.py:151 run_training] loading the apy dataset
+[11-25-26 16:44  train_zsl.py:153 run_training] start creating train loader ...
+[11-25-26 16:44  train_zsl.py:161 run_training] start creating test loader ...
+[11-25-26 16:44  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:44  train_zsl.py:209 run_training] Epoch [0] Val: * Summary: 
+* ZSL @top1: 4.5273
+
+[11-25-26 16:44  train_zsl.py:211 run_training] REPL epoch=0 upstream_top1=4.5273 full_top1=8.3333
+[11-25-26 16:44  train_zsl.py:226 run_training] * best so far is * ZSL @top1: 4.5273
+
+[11-25-26 16:44  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:44  train_zsl.py:209 run_training] Epoch [1] Val: * Summary: 
+* ZSL @top1: 14.2051
+
+[11-25-26 16:44  train_zsl.py:211 run_training] REPL epoch=1 upstream_top1=14.2051 full_top1=16.0401
+[11-25-26 16:44  train_zsl.py:226 run_training] * best so far is * ZSL @top1: 14.2051
+
+[11-25-26 16:44  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:44  train_zsl.py:209 run_training] Epoch [2] Val: * Summary: 
+* ZSL @top1: 14.0394
+
+[11-25-26 16:44  train_zsl.py:211 run_training] REPL epoch=2 upstream_top1=14.0394 full_top1=13.5314
+[11-25-26 16:44  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:44  train_zsl.py:209 run_training] Epoch [3] Val: * Summary: 
+* ZSL @top1: 12.4349
+
+[11-25-26 16:44  train_zsl.py:211 run_training] REPL epoch=3 upstream_top1=12.4349 full_top1=15.2282
+[11-25-26 16:44  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:44  train_zsl.py:209 run_training] Epoch [4] Val: * Summary: 
+* ZSL @top1: 24.2025
+
+[11-25-26 16:44  train_zsl.py:211 run_training] REPL epoch=4 upstream_top1=24.2025 full_top1=25.0483
+[11-25-26 16:44  train_zsl.py:226 run_training] * best so far is * ZSL @top1: 24.2025
+
+[11-25-26 16:44  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:44  train_zsl.py:209 run_training] Epoch [5] Val: * Summary: 
+* ZSL @top1: 28.7110
+
+[11-25-26 16:44  train_zsl.py:211 run_training] REPL epoch=5 upstream_top1=28.7110 full_top1=32.0974
+[11-25-26 16:44  train_zsl.py:226 run_training] * best so far is * ZSL @top1: 28.7110
+
+[11-25-26 16:44  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:44  train_zsl.py:209 run_training] Epoch [6] Val: * Summary: 
+* ZSL @top1: 16.5838
+
+[11-25-26 16:44  train_zsl.py:211 run_training] REPL epoch=6 upstream_top1=16.5838 full_top1=22.0664
+[11-25-26 16:44  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:44  train_zsl.py:209 run_training] Epoch [7] Val: * Summary: 
+* ZSL @top1: 19.4193
+
+[11-25-26 16:44  train_zsl.py:211 run_training] REPL epoch=7 upstream_top1=19.4193 full_top1=21.4292
+[11-25-26 16:45  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:45  train_zsl.py:209 run_training] Epoch [8] Val: * Summary: 
+* ZSL @top1: 25.7793
+
+[11-25-26 16:45  train_zsl.py:211 run_training] REPL epoch=8 upstream_top1=25.7793 full_top1=28.3383
+[11-25-26 16:45  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:45  train_zsl.py:209 run_training] Epoch [9] Val: * Summary: 
+* ZSL @top1: 16.8215
+
+[11-25-26 16:45  train_zsl.py:211 run_training] REPL epoch=9 upstream_top1=16.8215 full_top1=21.2395
+[11-25-26 16:45  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:45  train_zsl.py:209 run_training] Epoch [10] Val: * Summary: 
+* ZSL @top1: 17.2292
+
+[11-25-26 16:45  train_zsl.py:211 run_training] REPL epoch=10 upstream_top1=17.2292 full_top1=20.6842
+[11-25-26 16:45  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:45  train_zsl.py:209 run_training] Epoch [11] Val: * Summary: 
+* ZSL @top1: 22.3851
+
+[11-25-26 16:45  train_zsl.py:211 run_training] REPL epoch=11 upstream_top1=22.3851 full_top1=25.1843
+[11-25-26 16:45  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:45  train_zsl.py:209 run_training] Epoch [12] Val: * Summary: 
+* ZSL @top1: 20.1991
+
+[11-25-26 16:45  train_zsl.py:211 run_training] REPL epoch=12 upstream_top1=20.1991 full_top1=24.1556
+[11-25-26 16:45  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:45  train_zsl.py:209 run_training] Epoch [13] Val: * Summary: 
+* ZSL @top1: 22.4221
+
+[11-25-26 16:45  train_zsl.py:211 run_training] REPL epoch=13 upstream_top1=22.4221 full_top1=25.1873
+[11-25-26 16:45  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:45  train_zsl.py:209 run_training] Epoch [14] Val: * Summary: 
+* ZSL @top1: 24.8947
+
+[11-25-26 16:45  train_zsl.py:211 run_training] REPL epoch=14 upstream_top1=24.8947 full_top1=23.8583
+[11-25-26 16:45  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:45  train_zsl.py:209 run_training] Epoch [15] Val: * Summary: 
+* ZSL @top1: 21.6807
+
+[11-25-26 16:45  train_zsl.py:211 run_training] REPL epoch=15 upstream_top1=21.6807 full_top1=21.7358
+[11-25-26 16:45  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:45  train_zsl.py:209 run_training] Epoch [16] Val: * Summary: 
+* ZSL @top1: 19.9053
+
+[11-25-26 16:45  train_zsl.py:211 run_training] REPL epoch=16 upstream_top1=19.9053 full_top1=21.6046
+[11-25-26 16:45  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:46  train_zsl.py:209 run_training] Epoch [17] Val: * Summary: 
+* ZSL @top1: 21.5248
+
+[11-25-26 16:46  train_zsl.py:211 run_training] REPL epoch=17 upstream_top1=21.5248 full_top1=23.5822
+[11-25-26 16:46  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:46  train_zsl.py:209 run_training] Epoch [18] Val: * Summary: 
+* ZSL @top1: 19.8073
+
+[11-25-26 16:46  train_zsl.py:211 run_training] REPL epoch=18 upstream_top1=19.8073 full_top1=20.6326
+[11-25-26 16:46  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:46  train_zsl.py:209 run_training] Epoch [19] Val: * Summary: 
+* ZSL @top1: 25.1232
+
+[11-25-26 16:46  train_zsl.py:211 run_training] REPL epoch=19 upstream_top1=25.1232 full_top1=29.4121
+[11-25-26 16:46  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:46  train_zsl.py:209 run_training] Epoch [20] Val: * Summary: 
+* ZSL @top1: 15.7612
+
+[11-25-26 16:46  train_zsl.py:211 run_training] REPL epoch=20 upstream_top1=15.7612 full_top1=17.3735
+[11-25-26 16:46  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:46  train_zsl.py:209 run_training] Epoch [21] Val: * Summary: 
+* ZSL @top1: 17.3455
+
+[11-25-26 16:46  train_zsl.py:211 run_training] REPL epoch=21 upstream_top1=17.3455 full_top1=19.7808
+[11-25-26 16:46  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:46  train_zsl.py:209 run_training] Epoch [22] Val: * Summary: 
+* ZSL @top1: 16.3896
+
+[11-25-26 16:46  train_zsl.py:211 run_training] REPL epoch=22 upstream_top1=16.3896 full_top1=17.9654
+[11-25-26 16:46  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:46  train_zsl.py:209 run_training] Epoch [23] Val: * Summary: 
+* ZSL @top1: 18.6714
+
+[11-25-26 16:46  train_zsl.py:211 run_training] REPL epoch=23 upstream_top1=18.6714 full_top1=19.4991
+[11-25-26 16:46  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:46  train_zsl.py:209 run_training] Epoch [24] Val: * Summary: 
+* ZSL @top1: 24.4841
+
+[11-25-26 16:46  train_zsl.py:211 run_training] REPL epoch=24 upstream_top1=24.4841 full_top1=27.0392
+[11-25-26 16:46  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:46  train_zsl.py:209 run_training] Epoch [25] Val: * Summary: 
+* ZSL @top1: 23.6806
+
+[11-25-26 16:46  train_zsl.py:211 run_training] REPL epoch=25 upstream_top1=23.6806 full_top1=25.6966
+[11-25-26 16:46  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:46  train_zsl.py:209 run_training] Epoch [26] Val: * Summary: 
+* ZSL @top1: 18.0721
+
+[11-25-26 16:46  train_zsl.py:211 run_training] REPL epoch=26 upstream_top1=18.0721 full_top1=19.6722
+[11-25-26 16:47  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:47  train_zsl.py:209 run_training] Epoch [27] Val: * Summary: 
+* ZSL @top1: 22.0297
+
+[11-25-26 16:47  train_zsl.py:211 run_training] REPL epoch=27 upstream_top1=22.0297 full_top1=23.6791
+[11-25-26 16:47  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:47  train_zsl.py:209 run_training] Epoch [28] Val: * Summary: 
+* ZSL @top1: 26.0699
+
+[11-25-26 16:47  train_zsl.py:211 run_training] REPL epoch=28 upstream_top1=26.0699 full_top1=29.5199
+[11-25-26 16:47  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:47  train_zsl.py:209 run_training] Epoch [29] Val: * Summary: 
+* ZSL @top1: 17.5928
+
+[11-25-26 16:47  train_zsl.py:211 run_training] REPL epoch=29 upstream_top1=17.5928 full_top1=19.9042
+[11-25-26 16:47  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:47  train_zsl.py:209 run_training] Epoch [30] Val: * Summary: 
+* ZSL @top1: 17.7999
+
+[11-25-26 16:47  train_zsl.py:211 run_training] REPL epoch=30 upstream_top1=17.7999 full_top1=20.7185
+[11-25-26 16:47  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:47  train_zsl.py:209 run_training] Epoch [31] Val: * Summary: 
+* ZSL @top1: 20.4170
+
+[11-25-26 16:47  train_zsl.py:211 run_training] REPL epoch=31 upstream_top1=20.4170 full_top1=22.5872
+[11-25-26 16:47  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:47  train_zsl.py:209 run_training] Epoch [32] Val: * Summary: 
+* ZSL @top1: 20.0935
+
+[11-25-26 16:47  train_zsl.py:211 run_training] REPL epoch=32 upstream_top1=20.0935 full_top1=22.2795
+[11-25-26 16:47  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:47  train_zsl.py:209 run_training] Epoch [33] Val: * Summary: 
+* ZSL @top1: 20.9427
+
+[11-25-26 16:47  train_zsl.py:211 run_training] REPL epoch=33 upstream_top1=20.9427 full_top1=22.9732
+[11-25-26 16:47  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:47  train_zsl.py:209 run_training] Epoch [34] Val: * Summary: 
+* ZSL @top1: 19.2147
+
+[11-25-26 16:47  train_zsl.py:211 run_training] REPL epoch=34 upstream_top1=19.2147 full_top1=21.1395
+[11-25-26 16:47  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:47  train_zsl.py:209 run_training] Epoch [35] Val: * Summary: 
+* ZSL @top1: 21.6426
+
+[11-25-26 16:47  train_zsl.py:211 run_training] REPL epoch=35 upstream_top1=21.6426 full_top1=23.1320
+[11-25-26 16:47  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:47  train_zsl.py:209 run_training] Epoch [36] Val: * Summary: 
+* ZSL @top1: 21.4491
+
+[11-25-26 16:47  train_zsl.py:211 run_training] REPL epoch=36 upstream_top1=21.4491 full_top1=23.0792
+[11-25-26 16:48  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:48  train_zsl.py:209 run_training] Epoch [37] Val: * Summary: 
+* ZSL @top1: 21.0099
+
+[11-25-26 16:48  train_zsl.py:211 run_training] REPL epoch=37 upstream_top1=21.0099 full_top1=22.6730
+[11-25-26 16:48  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:48  train_zsl.py:209 run_training] Epoch [38] Val: * Summary: 
+* ZSL @top1: 20.8851
+
+[11-25-26 16:48  train_zsl.py:211 run_training] REPL epoch=38 upstream_top1=20.8851 full_top1=22.7578
+[11-25-26 16:48  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:48  train_zsl.py:209 run_training] Epoch [39] Val: * Summary: 
+* ZSL @top1: 20.4609
+
+[11-25-26 16:48  train_zsl.py:211 run_training] REPL epoch=39 upstream_top1=20.4609 full_top1=22.2445
+[11-25-26 16:48  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:48  train_zsl.py:209 run_training] Epoch [40] Val: * Summary: 
+* ZSL @top1: 20.1523
+
+[11-25-26 16:48  train_zsl.py:211 run_training] REPL epoch=40 upstream_top1=20.1523 full_top1=21.8789
+[11-25-26 16:48  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:48  train_zsl.py:209 run_training] Epoch [41] Val: * Summary: 
+* ZSL @top1: 20.3264
+
+[11-25-26 16:48  train_zsl.py:211 run_training] REPL epoch=41 upstream_top1=20.3264 full_top1=22.1320
+[11-25-26 16:48  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:48  train_zsl.py:209 run_training] Epoch [42] Val: * Summary: 
+* ZSL @top1: 19.5614
+
+[11-25-26 16:48  train_zsl.py:211 run_training] REPL epoch=42 upstream_top1=19.5614 full_top1=21.1534
+[11-25-26 16:48  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:48  train_zsl.py:209 run_training] Epoch [43] Val: * Summary: 
+* ZSL @top1: 20.4479
+
+[11-25-26 16:48  train_zsl.py:211 run_training] REPL epoch=43 upstream_top1=20.4479 full_top1=22.2471
+[11-25-26 16:48  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:48  train_zsl.py:209 run_training] Epoch [44] Val: * Summary: 
+* ZSL @top1: 19.8882
+
+[11-25-26 16:48  train_zsl.py:211 run_training] REPL epoch=44 upstream_top1=19.8882 full_top1=21.6797
+[11-25-26 16:48  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:48  train_zsl.py:209 run_training] Epoch [45] Val: * Summary: 
+* ZSL @top1: 20.3932
+
+[11-25-26 16:48  train_zsl.py:211 run_training] REPL epoch=45 upstream_top1=20.3932 full_top1=22.1597
+[11-25-26 16:48  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:49  train_zsl.py:209 run_training] Epoch [46] Val: * Summary: 
+* ZSL @top1: 20.0464
+
+[11-25-26 16:49  train_zsl.py:211 run_training] REPL epoch=46 upstream_top1=20.0464 full_top1=21.6517
+[11-25-26 16:49  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:49  train_zsl.py:209 run_training] Epoch [47] Val: * Summary: 
+* ZSL @top1: 20.2118
+
+[11-25-26 16:49  train_zsl.py:211 run_training] REPL epoch=47 upstream_top1=20.2118 full_top1=21.8754
+[11-25-26 16:49  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:49  train_zsl.py:209 run_training] Epoch [48] Val: * Summary: 
+* ZSL @top1: 18.0345
+
+[11-25-26 16:49  train_zsl.py:211 run_training] REPL epoch=48 upstream_top1=18.0345 full_top1=20.1048
+[11-25-26 16:49  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:49  train_zsl.py:209 run_training] Epoch [49] Val: * Summary: 
+* ZSL @top1: 19.9588
+
+[11-25-26 16:49  train_zsl.py:211 run_training] REPL epoch=49 upstream_top1=19.9588 full_top1=21.6587
+[11-25-26 16:49  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:49  train_zsl.py:209 run_training] Epoch [50] Val: * Summary: 
+* ZSL @top1: 19.9985
+
+[11-25-26 16:49  train_zsl.py:211 run_training] REPL epoch=50 upstream_top1=19.9985 full_top1=21.6744
+[11-25-26 16:49  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:49  train_zsl.py:209 run_training] Epoch [51] Val: * Summary: 
+* ZSL @top1: 19.9313
+
+[11-25-26 16:49  train_zsl.py:211 run_training] REPL epoch=51 upstream_top1=19.9313 full_top1=21.3540
+[11-25-26 16:49  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:49  train_zsl.py:209 run_training] Epoch [52] Val: * Summary: 
+* ZSL @top1: 20.3087
+
+[11-25-26 16:49  train_zsl.py:211 run_training] REPL epoch=52 upstream_top1=20.3087 full_top1=21.4773
+[11-25-26 16:49  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:49  train_zsl.py:209 run_training] Epoch [53] Val: * Summary: 
+* ZSL @top1: 20.0190
+
+[11-25-26 16:49  train_zsl.py:211 run_training] REPL epoch=53 upstream_top1=20.0190 full_top1=21.2814
+[11-25-26 16:49  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:49  train_zsl.py:209 run_training] Epoch [54] Val: * Summary: 
+* ZSL @top1: 19.9973
+
+[11-25-26 16:49  train_zsl.py:211 run_training] REPL epoch=54 upstream_top1=19.9973 full_top1=21.6087
+[11-25-26 16:49  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:49  train_zsl.py:209 run_training] Epoch [55] Val: * Summary: 
+* ZSL @top1: 19.2012
+
+[11-25-26 16:49  train_zsl.py:211 run_training] REPL epoch=55 upstream_top1=19.2012 full_top1=20.8188
+[11-25-26 16:50  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:50  train_zsl.py:209 run_training] Epoch [56] Val: * Summary: 
+* ZSL @top1: 18.6766
+
+[11-25-26 16:50  train_zsl.py:211 run_training] REPL epoch=56 upstream_top1=18.6766 full_top1=20.5276
+[11-25-26 16:50  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:50  train_zsl.py:209 run_training] Epoch [57] Val: * Summary: 
+* ZSL @top1: 18.9396
+
+[11-25-26 16:50  train_zsl.py:211 run_training] REPL epoch=57 upstream_top1=18.9396 full_top1=20.5699
+[11-25-26 16:50  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:50  train_zsl.py:209 run_training] Epoch [58] Val: * Summary: 
+* ZSL @top1: 18.8352
+
+[11-25-26 16:50  train_zsl.py:211 run_training] REPL epoch=58 upstream_top1=18.8352 full_top1=20.5213
+[11-25-26 16:50  train_zsl.py:325 validate] Evaluation: 12 novel tasks
+[11-25-26 16:50  train_zsl.py:209 run_training] Epoch [59] Val: * Summary: 
+* ZSL @top1: 19.8566
+
+[11-25-26 16:50  train_zsl.py:211 run_training] REPL epoch=59 upstream_top1=19.8566 full_top1=21.4258
+[11-25-26 16:50  train_zsl.py:244 run_training] ** Best ZSL accuracy = 28.7110

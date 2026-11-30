@@ -1,0 +1,388 @@
+[11-25-26 18:32  train_zsl.py:102 main] Results will be saved to zero-shot/checkpoints\cub\tafenet_default\cub-gzsl\run_1
+[11-25-26 18:32  train_zsl.py:104 main] start training model tafenet_default
+[11-25-26 18:32  train_zsl.py:151 run_training] loading the cub dataset
+[11-25-26 18:32  train_zsl.py:153 run_training] start creating train loader ...
+[11-25-26 18:32  train_zsl.py:161 run_training] start creating test loader ...
+[11-25-26 18:32  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:32  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:32  train_zsl.py:198 run_training] Epoch [0] Val: * Summary: 
+* GZSL @Unseen: 0.0000 	 @Seen: 0.7979 	 @mean_h: 0.0000
+
+[11-25-26 18:32  train_zsl.py:203 run_training] REPL epoch=0 upstream_u=0.0000 upstream_s=0.7979 upstream_h=0.0000 full_u=0.0000 full_s=0.6667 full_h=0.0000
+[11-25-26 18:32  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:32  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:33  train_zsl.py:198 run_training] Epoch [1] Val: * Summary: 
+* GZSL @Unseen: 0.0000 	 @Seen: 0.7979 	 @mean_h: 0.0000
+
+[11-25-26 18:33  train_zsl.py:203 run_training] REPL epoch=1 upstream_u=0.0000 upstream_s=0.7979 upstream_h=0.0000 full_u=0.0000 full_s=0.6667 full_h=0.0000
+[11-25-26 18:33  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:33  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:33  train_zsl.py:198 run_training] Epoch [2] Val: * Summary: 
+* GZSL @Unseen: 0.2135 	 @Seen: 0.7979 	 @mean_h: 0.3368
+
+[11-25-26 18:33  train_zsl.py:203 run_training] REPL epoch=2 upstream_u=0.2135 upstream_s=0.7979 upstream_h=0.3368 full_u=0.2667 full_s=0.6667 full_h=0.3810
+[11-25-26 18:33  train_zsl.py:221 run_training] * best so far is * GZSL @Unseen: 0.2135 	 @Seen: 0.7979 	 @mean_h: 0.3368
+
+[11-25-26 18:33  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:33  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:33  train_zsl.py:198 run_training] Epoch [3] Val: * Summary: 
+* GZSL @Unseen: 0.0958 	 @Seen: 0.7979 	 @mean_h: 0.1710
+
+[11-25-26 18:33  train_zsl.py:203 run_training] REPL epoch=3 upstream_u=0.0958 upstream_s=0.7979 upstream_h=0.1710 full_u=0.1000 full_s=0.6667 full_h=0.1739
+[11-25-26 18:34  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:34  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:34  train_zsl.py:198 run_training] Epoch [4] Val: * Summary: 
+* GZSL @Unseen: 0.9922 	 @Seen: 0.7979 	 @mean_h: 0.8845
+
+[11-25-26 18:34  train_zsl.py:203 run_training] REPL epoch=4 upstream_u=0.9922 upstream_s=0.7979 upstream_h=0.8845 full_u=0.9667 full_s=0.6667 full_h=0.7891
+[11-25-26 18:34  train_zsl.py:221 run_training] * best so far is * GZSL @Unseen: 0.9922 	 @Seen: 0.7979 	 @mean_h: 0.8845
+
+[11-25-26 18:34  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:34  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:34  train_zsl.py:198 run_training] Epoch [5] Val: * Summary: 
+* GZSL @Unseen: 0.1011 	 @Seen: 0.1476 	 @mean_h: 0.1200
+
+[11-25-26 18:34  train_zsl.py:203 run_training] REPL epoch=5 upstream_u=0.1011 upstream_s=0.1476 upstream_h=0.1200 full_u=0.1000 full_s=0.1333 full_h=0.1143
+[11-25-26 18:35  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:35  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:35  train_zsl.py:198 run_training] Epoch [6] Val: * Summary: 
+* GZSL @Unseen: 0.0284 	 @Seen: 0.1589 	 @mean_h: 0.0482
+
+[11-25-26 18:35  train_zsl.py:203 run_training] REPL epoch=6 upstream_u=0.0284 upstream_s=0.1589 upstream_h=0.0482 full_u=0.0333 full_s=0.1402 full_h=0.0539
+[11-25-26 18:35  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:35  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:35  train_zsl.py:198 run_training] Epoch [7] Val: * Summary: 
+* GZSL @Unseen: 0.9722 	 @Seen: 0.0648 	 @mean_h: 0.1215
+
+[11-25-26 18:35  train_zsl.py:203 run_training] REPL epoch=7 upstream_u=0.9722 upstream_s=0.0648 upstream_h=0.1215 full_u=0.5017 full_s=0.0833 full_h=0.1429
+[11-25-26 18:35  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:36  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:36  train_zsl.py:198 run_training] Epoch [8] Val: * Summary: 
+* GZSL @Unseen: 1.0239 	 @Seen: 0.0000 	 @mean_h: 0.0000
+
+[11-25-26 18:36  train_zsl.py:203 run_training] REPL epoch=8 upstream_u=1.0239 upstream_s=0.0000 upstream_h=0.0000 full_u=0.8868 full_s=0.0000 full_h=0.0000
+[11-25-26 18:36  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:36  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:36  train_zsl.py:198 run_training] Epoch [9] Val: * Summary: 
+* GZSL @Unseen: 0.3382 	 @Seen: 0.0000 	 @mean_h: 0.0000
+
+[11-25-26 18:36  train_zsl.py:203 run_training] REPL epoch=9 upstream_u=0.3382 upstream_s=0.0000 upstream_h=0.0000 full_u=0.3887 full_s=0.0000 full_h=0.0000
+[11-25-26 18:36  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:37  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:37  train_zsl.py:198 run_training] Epoch [10] Val: * Summary: 
+* GZSL @Unseen: 1.2462 	 @Seen: 0.1190 	 @mean_h: 0.2172
+
+[11-25-26 18:37  train_zsl.py:203 run_training] REPL epoch=10 upstream_u=1.2462 upstream_s=0.1190 upstream_h=0.2172 full_u=1.3176 full_s=0.0784 full_h=0.1480
+[11-25-26 18:37  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:37  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:37  train_zsl.py:198 run_training] Epoch [11] Val: * Summary: 
+* GZSL @Unseen: 1.9611 	 @Seen: 0.1251 	 @mean_h: 0.2352
+
+[11-25-26 18:37  train_zsl.py:203 run_training] REPL epoch=11 upstream_u=1.9611 upstream_s=0.1251 upstream_h=0.2352 full_u=1.9239 full_s=0.0952 full_h=0.1815
+[11-25-26 18:37  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:38  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:38  train_zsl.py:198 run_training] Epoch [12] Val: * Summary: 
+* GZSL @Unseen: 1.9638 	 @Seen: 0.0626 	 @mean_h: 0.1212
+
+[11-25-26 18:38  train_zsl.py:203 run_training] REPL epoch=12 upstream_u=1.9638 upstream_s=0.0626 upstream_h=0.1212 full_u=1.9431 full_s=0.0476 full_h=0.0930
+[11-25-26 18:38  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:38  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:38  train_zsl.py:198 run_training] Epoch [13] Val: * Summary: 
+* GZSL @Unseen: 1.6995 	 @Seen: 0.8673 	 @mean_h: 1.1485
+
+[11-25-26 18:38  train_zsl.py:203 run_training] REPL epoch=13 upstream_u=1.6995 upstream_s=0.8673 upstream_h=1.1485 full_u=1.8451 full_s=0.7154 full_h=1.0310
+[11-25-26 18:38  train_zsl.py:221 run_training] * best so far is * GZSL @Unseen: 1.6995 	 @Seen: 0.8673 	 @mean_h: 1.1485
+
+[11-25-26 18:38  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:38  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:39  train_zsl.py:198 run_training] Epoch [14] Val: * Summary: 
+* GZSL @Unseen: 4.3621 	 @Seen: 0.4848 	 @mean_h: 0.8726
+
+[11-25-26 18:39  train_zsl.py:203 run_training] REPL epoch=14 upstream_u=4.3621 upstream_s=0.4848 upstream_h=0.8726 full_u=4.4074 full_s=0.5291 full_h=0.9448
+[11-25-26 18:39  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:39  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:39  train_zsl.py:198 run_training] Epoch [15] Val: * Summary: 
+* GZSL @Unseen: 4.5199 	 @Seen: 0.0585 	 @mean_h: 0.1155
+
+[11-25-26 18:39  train_zsl.py:203 run_training] REPL epoch=15 upstream_u=4.5199 upstream_s=0.0585 upstream_h=0.1155 full_u=4.3459 full_s=0.0476 full_h=0.0942
+[11-25-26 18:39  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:39  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:39  train_zsl.py:198 run_training] Epoch [16] Val: * Summary: 
+* GZSL @Unseen: 4.5417 	 @Seen: 0.1900 	 @mean_h: 0.3648
+
+[11-25-26 18:39  train_zsl.py:203 run_training] REPL epoch=16 upstream_u=4.5417 upstream_s=0.1900 upstream_h=0.3648 full_u=4.3428 full_s=0.1976 full_h=0.3780
+[11-25-26 18:40  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:40  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:40  train_zsl.py:198 run_training] Epoch [17] Val: * Summary: 
+* GZSL @Unseen: 4.0861 	 @Seen: 0.1564 	 @mean_h: 0.3012
+
+[11-25-26 18:40  train_zsl.py:203 run_training] REPL epoch=17 upstream_u=4.0861 upstream_s=0.1564 upstream_h=0.3012 full_u=4.1165 full_s=0.1674 full_h=0.3218
+[11-25-26 18:40  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:40  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:40  train_zsl.py:198 run_training] Epoch [18] Val: * Summary: 
+* GZSL @Unseen: 4.9721 	 @Seen: 0.3158 	 @mean_h: 0.5939
+
+[11-25-26 18:40  train_zsl.py:203 run_training] REPL epoch=18 upstream_u=4.9721 upstream_s=0.3158 upstream_h=0.5939 full_u=4.7624 full_s=0.2497 full_h=0.4745
+[11-25-26 18:41  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:41  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:41  train_zsl.py:198 run_training] Epoch [19] Val: * Summary: 
+* GZSL @Unseen: 7.1087 	 @Seen: 0.1888 	 @mean_h: 0.3678
+
+[11-25-26 18:41  train_zsl.py:203 run_training] REPL epoch=19 upstream_u=7.1087 upstream_s=0.1888 upstream_h=0.3678 full_u=6.3311 full_s=0.1941 full_h=0.3767
+[11-25-26 18:41  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:41  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:41  train_zsl.py:198 run_training] Epoch [20] Val: * Summary: 
+* GZSL @Unseen: 4.4749 	 @Seen: 0.4079 	 @mean_h: 0.7476
+
+[11-25-26 18:41  train_zsl.py:203 run_training] REPL epoch=20 upstream_u=4.4749 upstream_s=0.4079 upstream_h=0.7476 full_u=4.3090 full_s=0.5582 full_h=0.9884
+[11-25-26 18:41  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:42  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:42  train_zsl.py:198 run_training] Epoch [21] Val: * Summary: 
+* GZSL @Unseen: 6.7048 	 @Seen: 0.3618 	 @mean_h: 0.6866
+
+[11-25-26 18:42  train_zsl.py:203 run_training] REPL epoch=21 upstream_u=6.7048 upstream_s=0.3618 upstream_h=0.6866 full_u=6.1078 full_s=0.3733 full_h=0.7036
+[11-25-26 18:42  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:42  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:42  train_zsl.py:198 run_training] Epoch [22] Val: * Summary: 
+* GZSL @Unseen: 3.6278 	 @Seen: 0.1908 	 @mean_h: 0.3626
+
+[11-25-26 18:42  train_zsl.py:203 run_training] REPL epoch=22 upstream_u=3.6278 upstream_s=0.1908 upstream_h=0.3626 full_u=3.5702 full_s=0.1822 full_h=0.3468
+[11-25-26 18:42  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:43  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:43  train_zsl.py:198 run_training] Epoch [23] Val: * Summary: 
+* GZSL @Unseen: 9.5483 	 @Seen: 0.5139 	 @mean_h: 0.9753
+
+[11-25-26 18:43  train_zsl.py:203 run_training] REPL epoch=23 upstream_u=9.5483 upstream_s=0.5139 upstream_h=0.9753 full_u=8.8192 full_s=0.5231 full_h=0.9877
+[11-25-26 18:43  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:43  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:43  train_zsl.py:198 run_training] Epoch [24] Val: * Summary: 
+* GZSL @Unseen: 7.1329 	 @Seen: 0.5249 	 @mean_h: 0.9779
+
+[11-25-26 18:43  train_zsl.py:203 run_training] REPL epoch=24 upstream_u=7.1329 upstream_s=0.5249 upstream_h=0.9779 full_u=6.5768 full_s=0.5221 full_h=0.9674
+[11-25-26 18:43  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:43  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:44  train_zsl.py:198 run_training] Epoch [25] Val: * Summary: 
+* GZSL @Unseen: 5.9164 	 @Seen: 0.2895 	 @mean_h: 0.5519
+
+[11-25-26 18:44  train_zsl.py:203 run_training] REPL epoch=25 upstream_u=5.9164 upstream_s=0.2895 upstream_h=0.5519 full_u=5.6730 full_s=0.3675 full_h=0.6903
+[11-25-26 18:44  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:44  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:44  train_zsl.py:198 run_training] Epoch [26] Val: * Summary: 
+* GZSL @Unseen: 2.5260 	 @Seen: 0.1581 	 @mean_h: 0.2976
+
+[11-25-26 18:44  train_zsl.py:203 run_training] REPL epoch=26 upstream_u=2.5260 upstream_s=0.1581 upstream_h=0.2976 full_u=2.4660 full_s=0.1389 full_h=0.2630
+[11-25-26 18:44  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:44  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:44  train_zsl.py:198 run_training] Epoch [27] Val: * Summary: 
+* GZSL @Unseen: 3.8475 	 @Seen: 0.3420 	 @mean_h: 0.6282
+
+[11-25-26 18:44  train_zsl.py:203 run_training] REPL epoch=27 upstream_u=3.8475 upstream_s=0.3420 upstream_h=0.6282 full_u=3.8827 full_s=0.4109 full_h=0.7431
+[11-25-26 18:45  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:45  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:45  train_zsl.py:198 run_training] Epoch [28] Val: * Summary: 
+* GZSL @Unseen: 5.7515 	 @Seen: 0.3089 	 @mean_h: 0.5863
+
+[11-25-26 18:45  train_zsl.py:203 run_training] REPL epoch=28 upstream_u=5.7515 upstream_s=0.3089 upstream_h=0.5863 full_u=5.7908 full_s=0.3939 full_h=0.7377
+[11-25-26 18:45  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:45  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:45  train_zsl.py:198 run_training] Epoch [29] Val: * Summary: 
+* GZSL @Unseen: 5.5169 	 @Seen: 1.0638 	 @mean_h: 1.7837
+
+[11-25-26 18:45  train_zsl.py:203 run_training] REPL epoch=29 upstream_u=5.5169 upstream_s=1.0638 upstream_h=1.7837 full_u=5.7662 full_s=1.2443 full_h=2.0469
+[11-25-26 18:45  train_zsl.py:221 run_training] * best so far is * GZSL @Unseen: 5.5169 	 @Seen: 1.0638 	 @mean_h: 1.7837
+
+[11-25-26 18:46  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:46  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:46  train_zsl.py:198 run_training] Epoch [30] Val: * Summary: 
+* GZSL @Unseen: 7.6838 	 @Seen: 1.0419 	 @mean_h: 1.8350
+
+[11-25-26 18:46  train_zsl.py:203 run_training] REPL epoch=30 upstream_u=7.6838 upstream_s=1.0419 upstream_h=1.8350 full_u=6.8132 full_s=1.0744 full_h=1.8561
+[11-25-26 18:46  train_zsl.py:221 run_training] * best so far is * GZSL @Unseen: 7.6838 	 @Seen: 1.0419 	 @mean_h: 1.8350
+
+[11-25-26 18:46  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:46  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:46  train_zsl.py:198 run_training] Epoch [31] Val: * Summary: 
+* GZSL @Unseen: 8.4897 	 @Seen: 1.1282 	 @mean_h: 1.9916
+
+[11-25-26 18:46  train_zsl.py:203 run_training] REPL epoch=31 upstream_u=8.4897 upstream_s=1.1282 upstream_h=1.9916 full_u=8.2353 full_s=1.1649 full_h=2.0411
+[11-25-26 18:46  train_zsl.py:221 run_training] * best so far is * GZSL @Unseen: 8.4897 	 @Seen: 1.1282 	 @mean_h: 1.9916
+
+[11-25-26 18:46  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:47  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:47  train_zsl.py:198 run_training] Epoch [32] Val: * Summary: 
+* GZSL @Unseen: 8.6300 	 @Seen: 1.2917 	 @mean_h: 2.2470
+
+[11-25-26 18:47  train_zsl.py:203 run_training] REPL epoch=32 upstream_u=8.6300 upstream_s=1.2917 upstream_h=2.2470 full_u=8.3336 full_s=1.2820 full_h=2.2221
+[11-25-26 18:47  train_zsl.py:221 run_training] * best so far is * GZSL @Unseen: 8.6300 	 @Seen: 1.2917 	 @mean_h: 2.2470
+
+[11-25-26 18:47  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:47  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:47  train_zsl.py:198 run_training] Epoch [33] Val: * Summary: 
+* GZSL @Unseen: 8.4445 	 @Seen: 1.0291 	 @mean_h: 1.8346
+
+[11-25-26 18:47  train_zsl.py:203 run_training] REPL epoch=33 upstream_u=8.4445 upstream_s=1.0291 upstream_h=1.8346 full_u=8.0304 full_s=1.0529 full_h=1.8617
+[11-25-26 18:47  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:48  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:48  train_zsl.py:198 run_training] Epoch [34] Val: * Summary: 
+* GZSL @Unseen: 9.3417 	 @Seen: 1.1873 	 @mean_h: 2.1069
+
+[11-25-26 18:48  train_zsl.py:203 run_training] REPL epoch=34 upstream_u=9.3417 upstream_s=1.1873 upstream_h=2.1069 full_u=8.9909 full_s=1.1515 full_h=2.0416
+[11-25-26 18:48  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:48  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:48  train_zsl.py:198 run_training] Epoch [35] Val: * Summary: 
+* GZSL @Unseen: 9.7944 	 @Seen: 0.9875 	 @mean_h: 1.7941
+
+[11-25-26 18:48  train_zsl.py:203 run_training] REPL epoch=35 upstream_u=9.7944 upstream_s=0.9875 upstream_h=1.7941 full_u=9.5622 full_s=0.9157 full_h=1.6714
+[11-25-26 18:48  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:48  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:49  train_zsl.py:198 run_training] Epoch [36] Val: * Summary: 
+* GZSL @Unseen: 9.0934 	 @Seen: 1.1877 	 @mean_h: 2.1010
+
+[11-25-26 18:49  train_zsl.py:203 run_training] REPL epoch=36 upstream_u=9.0934 upstream_s=1.1877 upstream_h=2.1010 full_u=8.9272 full_s=1.1423 full_h=2.0254
+[11-25-26 18:49  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:49  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:49  train_zsl.py:198 run_training] Epoch [37] Val: * Summary: 
+* GZSL @Unseen: 9.9415 	 @Seen: 1.3631 	 @mean_h: 2.3975
+
+[11-25-26 18:49  train_zsl.py:203 run_training] REPL epoch=37 upstream_u=9.9415 upstream_s=1.3631 upstream_h=2.3975 full_u=9.4215 full_s=1.3455 full_h=2.3547
+[11-25-26 18:49  train_zsl.py:221 run_training] * best so far is * GZSL @Unseen: 9.9415 	 @Seen: 1.3631 	 @mean_h: 2.3975
+
+[11-25-26 18:49  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:49  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:50  train_zsl.py:198 run_training] Epoch [38] Val: * Summary: 
+* GZSL @Unseen: 10.0874 	 @Seen: 1.1621 	 @mean_h: 2.0841
+
+[11-25-26 18:50  train_zsl.py:203 run_training] REPL epoch=38 upstream_u=10.0874 upstream_s=1.1621 upstream_h=2.0841 full_u=9.5363 full_s=1.1201 full_h=2.0047
+[11-25-26 18:50  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:50  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:50  train_zsl.py:198 run_training] Epoch [39] Val: * Summary: 
+* GZSL @Unseen: 9.3279 	 @Seen: 1.4446 	 @mean_h: 2.5017
+
+[11-25-26 18:50  train_zsl.py:203 run_training] REPL epoch=39 upstream_u=9.3279 upstream_s=1.4446 upstream_h=2.5017 full_u=8.9647 full_s=1.4012 full_h=2.4236
+[11-25-26 18:50  train_zsl.py:221 run_training] * best so far is * GZSL @Unseen: 9.3279 	 @Seen: 1.4446 	 @mean_h: 2.5017
+
+[11-25-26 18:50  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:50  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:50  train_zsl.py:198 run_training] Epoch [40] Val: * Summary: 
+* GZSL @Unseen: 10.2591 	 @Seen: 1.0845 	 @mean_h: 1.9616
+
+[11-25-26 18:50  train_zsl.py:203 run_training] REPL epoch=40 upstream_u=10.2591 upstream_s=1.0845 upstream_h=1.9616 full_u=9.8165 full_s=0.9927 full_h=1.8031
+[11-25-26 18:51  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:51  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:51  train_zsl.py:198 run_training] Epoch [41] Val: * Summary: 
+* GZSL @Unseen: 10.5388 	 @Seen: 1.6303 	 @mean_h: 2.8237
+
+[11-25-26 18:51  train_zsl.py:203 run_training] REPL epoch=41 upstream_u=10.5388 upstream_s=1.6303 upstream_h=2.8237 full_u=9.8950 full_s=1.6127 full_h=2.7734
+[11-25-26 18:51  train_zsl.py:221 run_training] * best so far is * GZSL @Unseen: 10.5388 	 @Seen: 1.6303 	 @mean_h: 2.8237
+
+[11-25-26 18:51  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:51  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:51  train_zsl.py:198 run_training] Epoch [42] Val: * Summary: 
+* GZSL @Unseen: 11.2501 	 @Seen: 1.0723 	 @mean_h: 1.9579
+
+[11-25-26 18:51  train_zsl.py:203 run_training] REPL epoch=42 upstream_u=11.2501 upstream_s=1.0723 upstream_h=1.9579 full_u=10.6152 full_s=1.0353 full_h=1.8867
+[11-25-26 18:52  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:52  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:52  train_zsl.py:198 run_training] Epoch [43] Val: * Summary: 
+* GZSL @Unseen: 11.5720 	 @Seen: 1.1575 	 @mean_h: 2.1046
+
+[11-25-26 18:52  train_zsl.py:203 run_training] REPL epoch=43 upstream_u=11.5720 upstream_s=1.1575 upstream_h=2.1046 full_u=11.1742 full_s=1.1332 full_h=2.0577
+[11-25-26 18:52  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:52  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:52  train_zsl.py:198 run_training] Epoch [44] Val: * Summary: 
+* GZSL @Unseen: 10.7068 	 @Seen: 1.0491 	 @mean_h: 1.9109
+
+[11-25-26 18:52  train_zsl.py:203 run_training] REPL epoch=44 upstream_u=10.7068 upstream_s=1.0491 upstream_h=1.9109 full_u=10.0612 full_s=1.0726 full_h=1.9386
+[11-25-26 18:52  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:53  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:53  train_zsl.py:198 run_training] Epoch [45] Val: * Summary: 
+* GZSL @Unseen: 10.8124 	 @Seen: 1.0503 	 @mean_h: 1.9146
+
+[11-25-26 18:53  train_zsl.py:203 run_training] REPL epoch=45 upstream_u=10.8124 upstream_s=1.0503 upstream_h=1.9146 full_u=10.3990 full_s=1.0120 full_h=1.8446
+[11-25-26 18:53  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:53  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:53  train_zsl.py:198 run_training] Epoch [46] Val: * Summary: 
+* GZSL @Unseen: 10.9196 	 @Seen: 1.2698 	 @mean_h: 2.2751
+
+[11-25-26 18:53  train_zsl.py:203 run_training] REPL epoch=46 upstream_u=10.9196 upstream_s=1.2698 upstream_h=2.2751 full_u=10.3571 full_s=1.2947 full_h=2.3017
+[11-25-26 18:53  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:54  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:54  train_zsl.py:198 run_training] Epoch [47] Val: * Summary: 
+* GZSL @Unseen: 10.6995 	 @Seen: 1.2901 	 @mean_h: 2.3025
+
+[11-25-26 18:54  train_zsl.py:203 run_training] REPL epoch=47 upstream_u=10.6995 upstream_s=1.2901 upstream_h=2.3025 full_u=10.3802 full_s=1.2576 full_h=2.2434
+[11-25-26 18:54  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:54  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:54  train_zsl.py:198 run_training] Epoch [48] Val: * Summary: 
+* GZSL @Unseen: 10.3731 	 @Seen: 1.5555 	 @mean_h: 2.7053
+
+[11-25-26 18:54  train_zsl.py:203 run_training] REPL epoch=48 upstream_u=10.3731 upstream_s=1.5555 upstream_h=2.7053 full_u=9.9934 full_s=1.4982 full_h=2.6057
+[11-25-26 18:54  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:54  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:55  train_zsl.py:198 run_training] Epoch [49] Val: * Summary: 
+* GZSL @Unseen: 10.6528 	 @Seen: 2.1548 	 @mean_h: 3.5845
+
+[11-25-26 18:55  train_zsl.py:203 run_training] REPL epoch=49 upstream_u=10.6528 upstream_s=2.1548 upstream_h=3.5845 full_u=10.4980 full_s=2.0933 full_h=3.4906
+[11-25-26 18:55  train_zsl.py:221 run_training] * best so far is * GZSL @Unseen: 10.6528 	 @Seen: 2.1548 	 @mean_h: 3.5845
+
+[11-25-26 18:55  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:55  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:55  train_zsl.py:198 run_training] Epoch [50] Val: * Summary: 
+* GZSL @Unseen: 10.9223 	 @Seen: 1.5965 	 @mean_h: 2.7857
+
+[11-25-26 18:55  train_zsl.py:203 run_training] REPL epoch=50 upstream_u=10.9223 upstream_s=1.5965 upstream_h=2.7857 full_u=10.2513 full_s=1.6561 full_h=2.8515
+[11-25-26 18:55  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:55  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:55  train_zsl.py:198 run_training] Epoch [51] Val: * Summary: 
+* GZSL @Unseen: 10.1034 	 @Seen: 1.5395 	 @mean_h: 2.6719
+
+[11-25-26 18:55  train_zsl.py:203 run_training] REPL epoch=51 upstream_u=10.1034 upstream_s=1.5395 upstream_h=2.6719 full_u=10.0961 full_s=1.5827 full_h=2.7365
+[11-25-26 18:56  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:56  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:56  train_zsl.py:198 run_training] Epoch [52] Val: * Summary: 
+* GZSL @Unseen: 11.0961 	 @Seen: 1.7148 	 @mean_h: 2.9705
+
+[11-25-26 18:56  train_zsl.py:203 run_training] REPL epoch=52 upstream_u=11.0961 upstream_s=1.7148 upstream_h=2.9705 full_u=10.7513 full_s=1.7525 full_h=3.0137
+[11-25-26 18:56  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:56  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:56  train_zsl.py:198 run_training] Epoch [53] Val: * Summary: 
+* GZSL @Unseen: 11.1272 	 @Seen: 1.6474 	 @mean_h: 2.8699
+
+[11-25-26 18:56  train_zsl.py:203 run_training] REPL epoch=53 upstream_u=11.1272 upstream_s=1.6474 upstream_h=2.8699 full_u=10.5285 full_s=1.7044 full_h=2.9338
+[11-25-26 18:57  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:57  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:57  train_zsl.py:198 run_training] Epoch [54] Val: * Summary: 
+* GZSL @Unseen: 10.7175 	 @Seen: 1.4738 	 @mean_h: 2.5912
+
+[11-25-26 18:57  train_zsl.py:203 run_training] REPL epoch=54 upstream_u=10.7175 upstream_s=1.4738 upstream_h=2.5912 full_u=10.4247 full_s=1.5041 full_h=2.6289
+[11-25-26 18:57  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:57  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:57  train_zsl.py:198 run_training] Epoch [55] Val: * Summary: 
+* GZSL @Unseen: 11.2025 	 @Seen: 1.6264 	 @mean_h: 2.8404
+
+[11-25-26 18:57  train_zsl.py:203 run_training] REPL epoch=55 upstream_u=11.2025 upstream_s=1.6264 upstream_h=2.8404 full_u=10.6867 full_s=1.7670 full_h=3.0326
+[11-25-26 18:57  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:58  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:58  train_zsl.py:198 run_training] Epoch [56] Val: * Summary: 
+* GZSL @Unseen: 10.9749 	 @Seen: 1.4157 	 @mean_h: 2.5079
+
+[11-25-26 18:58  train_zsl.py:203 run_training] REPL epoch=56 upstream_u=10.9749 upstream_s=1.4157 upstream_h=2.5079 full_u=10.4921 full_s=1.4795 full_h=2.5933
+[11-25-26 18:58  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:58  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:58  train_zsl.py:198 run_training] Epoch [57] Val: * Summary: 
+* GZSL @Unseen: 10.6826 	 @Seen: 1.7155 	 @mean_h: 2.9562
+
+[11-25-26 18:58  train_zsl.py:203 run_training] REPL epoch=57 upstream_u=10.6826 upstream_s=1.7155 upstream_h=2.9562 full_u=10.3341 full_s=1.8473 full_h=3.1344
+[11-25-26 18:58  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:59  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:59  train_zsl.py:198 run_training] Epoch [58] Val: * Summary: 
+* GZSL @Unseen: 10.9824 	 @Seen: 1.5365 	 @mean_h: 2.6959
+
+[11-25-26 18:59  train_zsl.py:203 run_training] REPL epoch=58 upstream_u=10.9824 upstream_s=1.5365 upstream_h=2.6959 full_u=10.4932 full_s=1.6164 full_h=2.8012
+[11-25-26 18:59  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:59  train_zsl.py:325 validate] Evaluation: 200 novel tasks
+[11-25-26 18:59  train_zsl.py:198 run_training] Epoch [59] Val: * Summary: 
+* GZSL @Unseen: 11.4305 	 @Seen: 1.9307 	 @mean_h: 3.3034
+
+[11-25-26 18:59  train_zsl.py:203 run_training] REPL epoch=59 upstream_u=11.4305 upstream_s=1.9307 upstream_h=3.3034 full_u=10.9249 full_s=2.0236 full_h=3.4147
+[11-25-26 18:59  train_zsl.py:240 run_training] ** Best GZSL: mean_h = 3.5845	@Unseen = 10.6528	@Seen = 2.1548
